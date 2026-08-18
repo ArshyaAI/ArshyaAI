@@ -1,36 +1,42 @@
-# Arshya AI
+# Arshya
 
-I build and debug practical systems with AI agents, automation, commerce, and infrastructure.
+I build **observable, reliable AI developer systems**: agent orchestration, session telemetry, model routing, and practical tools that turn high-agency workflows into shipped outcomes.
 
-## Same-day rescue sprint
+Based in Zurich. I share the engineering details on [X](https://x.com/arshya_7).
 
-I currently have limited same-day rescue capacity for urgent technical blockers.
+## Featured work
 
-Best fit:
+### [Codex Session Inventory](https://github.com/ArshyaAI/codex-session-inventory)
 
-- Shopify store or checkout issues
-- Railway, deployment, database, or runtime failures
-- AI automation workflows that are stuck before launch
-- Debugging, cleanup, and handoff documentation for small production problems
+A local, read-only view of Codex parent sessions, subagent lineage, models, reasoning levels, and raw-token concentration.
 
-Format:
+- Built after one recorded tree reached 1,080 linked descendants
+- No JSONL conversation-body scans
+- Server-side privacy mode for screen sharing
+- 31 automated tests plus a deterministic 10,000-record performance gate
+- [Try the synthetic live demo](https://codex-session-inventory.vercel.app)
 
-- Fixed 2h or 4h sprint
-- Clear scope before kickoff
-- Written result summary after the sprint
-- Priority on revenue-blocking or launch-blocking issues
+### [Claude from Codex](https://github.com/ArshyaAI/claude-from-codex)
 
-Fast intake page: https://arshyaai.github.io/ArshyaAI/
+Makes local Codex history natively resumable from Claude Code's `/resume` picker with zero runtime dependencies and a reversible sync path.
 
-Details and pricing bands: [RESCUE-SPRINT.md](./RESCUE-SPRINT.md)
+### [OpenLimits Audit](https://github.com/ArshyaAI/openlimits-audit)
 
-Recent public proof:
+Open-source work around making AI limits and usage behavior inspectable instead of guessed.
 
-- Algora / Highlight bounty PR: https://github.com/highlight/highlight/pull/10471
-- Public skill/repo work: https://github.com/ArshyaAI/ctos-skill
+### [Claude Code X-Ray](https://github.com/ArshyaAI/claude-code-xray)
 
-Contact:
+A focused attempt to make Claude Code configuration visible, debuggable, and shareable.
 
-- Email: ashbahal2000@gmail.com
+## What I care about
 
-Send the issue, the fastest way to reproduce it, and what outcome would make the sprint worth it.
+- Agent systems that remain understandable at real scale
+- Truthful completion, recovery, privacy, and resource boundaries
+- Small developer tools with sharp evidence instead of inflated claims
+- AI systems that improve real commerce, data, and infrastructure workflows
+
+## Work with me
+
+I occasionally take focused implementation or rescue sprints when AI tooling, deployment, infrastructure, or commerce is blocking a launch. [Scope and format](./RESCUE-SPRINT.md).
+
+For public technical questions, open a discussion on the relevant repository. Never include secrets, credentials, or private client data in an issue.
