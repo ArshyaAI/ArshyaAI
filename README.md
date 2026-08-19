@@ -14,9 +14,9 @@ A local, read-only view of Codex parent sessions, subagent lineage, models, reas
 
 - Built after one recorded tree reached 1,080 linked descendants
 - No JSONL conversation-body scans
-- Server-side privacy mode for screen sharing
-- 31 automated tests plus a deterministic 10,000-record performance gate
-- [Try the synthetic live demo](https://codex-session-inventory.vercel.app)
+- Server-side Share-safe view for screen sharing
+- 37 automated tests plus a deterministic 10,000-record performance gate
+- [Explore the synthetic Sample workspace](https://codex-session-inventory.vercel.app)
 
 ### [Claude from Codex](https://github.com/ArshyaAI/claude-from-codex)
 
