@@ -1,6 +1,8 @@
 # Arshya
 
-I build **observable, reliable AI developer systems**: agent orchestration, session telemetry, model routing, and practical tools that turn high-agency workflows into shipped outcomes.
+I build and design **AI applications that multiply employee productivity inside companies** — then share the reusable tools behind them.
+
+My public work focuses on what makes high-agency AI useful in practice: agent orchestration, session telemetry, model routing, reliability, and deployment.
 
 Based in Zurich. I share the engineering details on [X](https://x.com/arshya_7).
 
@@ -37,6 +39,8 @@ A focused attempt to make Claude Code configuration visible, debuggable, and sha
 
 ## Work with me
 
-I occasionally take focused implementation or rescue sprints when AI tooling, deployment, infrastructure, or commerce is blocking a launch. [Scope and format](./RESCUE-SPRINT.md).
+I work with companies where AI can remove a real operating constraint across research, analytics, content, commerce, deployment, or internal knowledge work. The goal is measurable output per employee, not demo theater.
+
+For bounded implementation or rescue work, see [scope and format](./RESCUE-SPRINT.md).
 
 For public technical questions, open a discussion on the relevant repository. Never include secrets, credentials, or private client data in an issue.
