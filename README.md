@@ -1,60 +1,81 @@
-# Arshya
+# Arshya Shahheydari
 
-I build and design **AI applications that multiply employee productivity inside companies** — then share the reusable tools behind them.
+**Founder and builder of operational AI systems.**
 
-My public work focuses on what makes high-agency AI useful in practice: agent orchestration, session telemetry, model routing, reliability, and deployment.
+I turn messy workflows into small, evidence-driven systems that help people make
+clearer decisions. My public work focuses on AI developer infrastructure; company
+work stays private unless it can be shared responsibly.
 
-Based in Zurich. I share the engineering details on [X](https://x.com/arshya_7).
+Based in Zurich. I share engineering notes on [X](https://x.com/arshya_7).
 
 ## Start here
 
 ### [Runnel](https://github.com/ArshyaAI/runnel)
 
 A local-first macOS workflow radar for developers running many AI coding agents.
-It keeps recovery locked unless exact, versioned evidence proves that one childless
-worker is safe to stop.
+Read-only inspection is the default; recovery remains locked unless a versioned,
+fail-closed evidence contract proves one exact worker safe to stop.
 
-- Built after a completed Codex worker kept rereading an unchanged 4.5 GB session file
-- Read-only by default; no raw-PID command, `SIGKILL`, daemon, telemetry, or API key
-- Native Apple Silicon and Intel release with checksums, SBOMs, and provenance
+- Native Apple Silicon and Intel release
+- Checksums, SBOMs, and GitHub build provenance
+- No daemon, account, API key, telemetry, raw-PID command, or `SIGKILL`
 - Install: `brew install ArshyaAI/tap/runnel`
+
+[Release](https://github.com/ArshyaAI/runnel/releases/tag/v0.1.1) ·
+[23-second public-safe demo](https://github.com/ArshyaAI/runnel/blob/main/assets/launch/runnel-demo-v011-social.mp4) ·
+[Origin story](https://github.com/ArshyaAI/runnel/blob/main/docs/ORIGIN_STORY.md)
 
 ### [Canary Matrix](https://github.com/ArshyaAI/canary-matrix)
 
-An open-source conformance harness for detecting when an AI coding CLI upgrade changes
-a real workflow. It turns issue reports into versioned, reproducible contracts instead
-of another subjective model benchmark.
+An open-source conformance harness for detecting when an AI coding CLI upgrade
+changes a defined workflow. It converts issue-derived behavior into versioned,
+reviewable baseline-versus-candidate contracts with explicit evidence boundaries.
 
 ### [Codex Session Inventory](https://github.com/ArshyaAI/codex-session-inventory)
 
-A local, read-only view of Codex parent sessions, subagent lineage, models, reasoning levels, and raw-token concentration.
+A local, read-only view of Codex parent sessions, subagent lineage, models,
+reasoning levels, and raw-token concentration. The hosted
+[sample workspace](https://codex-session-inventory.vercel.app) uses synthetic data
+and cannot access a visitor's machine or Codex history.
 
-- Built after one recorded tree reached 1,080 linked descendants
-- No JSONL conversation-body scans
-- Server-side Share-safe view for screen sharing
-- 37 automated tests plus a deterministic 10,000-record performance gate
-- [Explore the synthetic Sample workspace](https://codex-session-inventory.vercel.app)
-
-Other experiments include [Claude from Codex](https://github.com/ArshyaAI/claude-from-codex),
+Other public experiments include
+[Claude from Codex](https://github.com/ArshyaAI/claude-from-codex),
 [OpenLimits Audit](https://github.com/ArshyaAI/openlimits-audit), and
 [Claude Code X-Ray](https://github.com/ArshyaAI/claude-code-xray).
 
-## What I care about
+## Current focus
 
-- Agent systems that remain understandable at real scale
-- Truthful completion, recovery, privacy, and resource boundaries
-- Small developer tools with sharp evidence instead of inflated claims
-- AI systems that improve real commerce, data, and infrastructure workflows
+- Operational AI that removes a real constraint in a company workflow
+- Agent systems that remain understandable under real load
+- Local-first tooling for observability, reliability, privacy, and recovery
+- Turning repeated operator pain into small, reusable developer tools
+
+## How I build
+
+1. **Map the decision.** Define the user, owner, input, action, and failure boundary
+   before choosing a model or interface.
+2. **Establish the truth.** Separate measured facts, assumptions, and unknowns.
+3. **Build the smallest proof.** Prefer a narrow end-to-end loop over a broad demo.
+4. **Fail closed.** Read-only first; least privilege; contradictions stay visible.
+5. **Transfer ownership.** A useful system must be understandable without permanent
+   dependence on its builder.
+
+## Founder background
+
+Before focusing on operational AI, I co-founded the Swiss sustainability startup
+Togeco. That experience shaped how I work now: the product matters, but distribution,
+adoption, operational detail, and clear ownership decide whether it creates value.
+
+[Forbes 30 Under 30 Europe 2024 profile](https://www.forbes.com/profile/arshya-shahheydari/) ·
+[Founder interview](https://founded.ch/interview_mit_gruender_von_togeco/)
 
 ## Work with me
 
-I work with companies where AI can remove a real operating constraint across research,
-analytics, content, commerce, deployment, or internal knowledge work. The goal is
-measurable output per employee, not demo theater.
+I am interested in bounded company pilots and technical collaborations where the
+workflow, baseline, owner, and evidence of success can be made explicit. The goal is
+measurable operating improvement—not demo theater.
 
-For AI labs and technical teams, I am especially interested in agent reliability,
-developer infrastructure, and high-agency systems that remain observable under real load.
-
-For bounded implementation or rescue work, see [scope and format](./RESCUE-SPRINT.md).
-
-For public technical questions, open a discussion on the relevant repository. Never include secrets, credentials, or private client data in an issue.
+For public technical questions, use the relevant repository's discussions or issues.
+For a time-boxed implementation or rescue engagement, see the
+[scope and format](./RESCUE-SPRINT.md). Never post credentials, secrets, or private
+client data in a public issue.
